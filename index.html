@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <Title> COS107 Group 5 - Lamii </Title>
+        <link rel="stylesheet" href="style.css"></link>
+    </head>
+    <body>
+        <div class="card">
+            <p><strong>NAME: AKANDE OLAMIPEJU MOYOSOREOLUWA</strong> </p>
+            <p><strong>DEPARTMENT: SOFTWARE ENGINEERING GROUP A</strong></p> 
+            <p><strong>MATRIC NO: 26/0202</strong></p> 
+            <p><strong>COURSE CODE: COS107</strong></p> 
+            
+        </div>
+        <br> <br>
+
+        <h1><center>HTML FUNDAMENTALS</center></h1>
+        <div class="intro">
+         <p>Hii, welcome to Lamii's section of the COS107 Group 5's presentation of Html Fundamentals. The following topics will be addressed;</p>
+          <ul>
+             <li>HTML List: Ordered and Unordered lists</li>
+             <li>Internal linking: ID Attributes</li>
+             <li>HTML Forms</li>
+             <li>HTML Tables</li>
+             <li>Semantic tags</li>
+             <li>HTML Characters</li>
+             <li>HTML Media</li>
+         </ul>
+
+          <p>After each section an example will be referred to using the Group 5's main project website embodying all these topics named "Babcock Cafeteria"</p>
+         </div>
+         <h2>TOPIC 1: HTML List</h2>
+        <div class="html-list">
+             <p>HTML Lists are simply structural elements used to group and display a collection of related items on a webpage. The types of HTML Lists include;</p>
+            <div class="list">
+          <ol>
+            <li>Ordered Lists</li>
+            <Li>Unordered Lists</Li>
+            <li>Description Lists</li>
+          </ol>
+            </div>
+
+        <ul id="ORDERED LIST:">
+            <li><strong>ORDERED LIST:</strong> These are used for rankings in which sequence matters or to give step-by-step instructions. They display items with numbers or letter using the '&lt;ol&gt;' tag and '&lt;li&gt;' for individual numbered items . A demonstration is given below</li>
+        </ul>
+        </div>
+        
+        <div class="example-cards">
+
+            <div class="card2"> 
+            <strong>CODE:</strong>
+            <p>
+                html <br>
+            &lt;ol&gt; <br>
+                &lt;li&gt;Present your meal card at the entrance&lt;/li&gt; <br>
+                &lt;li&gt;Collect a clean tray and cutlery&lt;/li&gt; <br>
+                &lt;li&gt;Choose between the Main Menu or Special Diet line&lt;/li&gt; <br>
+             &lt;/ol&gt; 
+            </p>
+        </div>
+
+        <div class="card3">
+            <strong>RESULT:</strong> 
+            <ol>
+                <li>Present your meal card at the entrance</li> <br>
+                <li>Collect a clean tray and cutlery</li> <br>
+                <li>Choose between the Main Menu or Special Diet line</li>
+            </ol>
+        </div>
+
+        </div>
+
+       <div class="html-list2">
+        <ul id="UNORDERED LIST:">
+            <li><strong>UNORDERED LIST:</strong> This is used when the order of items doesn't matter. They display items with bullet points using the '&lt;ul&gt;' tag and '&lt;li&gt;' for individual bullet point items . A demonstration is given below</li>
+        </ul>
+       </div>
+
+       <div class="example-cards2">
+
+            <div class="card4"> 
+            <strong>CODE:</strong>
+            <p>
+                html <br>
+            &lt;ul&gt; <br>
+                &lt;li&gt;Home&lt;/li&gt; <br>
+                &lt;li&gt;Guidelines&lt;/li&gt; <br>
+                &lt;li&gt;Food Menu&lt;/li&gt; <br>
+                &lt;li&gt;Special Order&lt;/li&gt; <br>
+             &lt;/ul&gt; 
+            </p>
+        </div>
+
+        <div class="card5">
+            <strong>RESULT:</strong> 
+            <ul>
+                <li>Home</li> <br>
+                <li>Guidelines</li> <br>
+                <li>Food Menu</li> <br>
+                <li>Special Order</li>
+            </ul>
+        </div>
+
+        </div>
+
+        <div class="html-list2">
+        <ul id="DESCRIPTION LIST:">
+            <li><strong>DESCRIPTION LIST:</strong> This is used to pair specific terms with their corresponding descriptions or definitions. They use the general '&lt;dl&gt;' tag, '&lt;dt&gt;' (term) tag for the word being defined, and the '&lt;dd&gt;' (description) tag for the definition itself. A demonstration is given below</li>
+        </ul>
+       </div>
+
+       <div class="example-cards3">
+
+            <div class="card6"> 
+            <strong>CODE:</strong>
+            <p>
+                html <br>
+            &lt;dl&gt; <br>
+                &lt;dt&gt;&lt;strong&gt;Breakfast&lt;/strong&gt;&lt;/dt&gt; <br>
+                &lt;dd&gt;7:00AM &amp;ndash; 9:30PM &lt;/dd&gt; <br>
+                &lt;dt&gt;&lt;strong&gt;Lunch&lt;/strong&gt;&lt;/dt&gt; <br>
+                &lt;dd&gt;12:30PM &amp;ndash; 3:00PM&lt;/dd&gt; <br> 
+                &lt;dt&gt;&lt;strong&gt;Dinner&lt;/strong&gt;&lt;/dt&gt; <br>
+                &lt;dd&gt;5:30PM &amp;ndash; 7:30PM &lt;/dd&gt; <br>
+             &lt;/dl&gt; 
+            </p>
+        </div>
+
+        <div class="card7">
+            <strong>RESULT:</strong> 
+           <dl>
+      <dt><strong>Breakfast</strong></dt>
+      <dd>7:00 AM &ndash; 9:30 AM</dd>
+      <dt><strong>Lunch</strong></dt>
+      <dd>12:30 PM &ndash; 3:00 PM</dd>
+      <dt><strong>Dinner</strong></dt>
+      <dd>5:30 PM &ndash; 7:30 PM</dd>
+    </dl>
+ 
+        </div>
+
+        </div>
+
+        <h2>TOPIC 2: Internal linking</h2>
+        <div class="html-list3">
+             <p>Internal linking is the process of dreating hyperlinks that connect one page of a website to another page of that same website. The anchor tag, '&lt;a&gt;' makes use of the <strong>href</strong> attribute to specify the destination page, allowing users to navigate between different pages of the same website. For Example; here are links to the listing types mentioned in the previous topic </p>
+             <nav>
+                <ul>
+                <li><a href="#ORDERED LIST:">Ordered list</a></li>
+                <li><a href="#UNORDERED LIST:">Unordered List:</a></li>
+                <li><a href="#DESCRIPTION LIST:">Description List:</a></li>
+                </ul>
+             </nav>
+            </div>
+            <h2>TOPIC 3: HTML Forms</h2>
+            <div class="html-form">
+             <p>A HTML form is a section of a webpage that allows users to enter and submit information. In simple terms, HTML forns are used to collect information from websit visitors E.g </p>
+             <ol>
+                <li>Sign up for an account</li>
+                <li>Log in to a website</li>
+                <li>Fill out a registration form</li>
+            </ol>
+             <p> The &ltform&gt tag is used to create a form in HTML. A demonstration is shown below</p>
+
+            </div>
+            <div class="example-cards4">
+
+            <div class="card8"> 
+            <strong>CODE:</strong>
+            <p>
+               &lt;form&gt; <br>
+               &lt;label for="name"&gt;Full Name:&lt;/label&gt; <br>
+               &lt;input type="text" id="name"&gt; <br>
+               <br>
+               &lt;label for="email"&gt;Email:&lt;/label&gt; <br>
+               &lt;input type="email" id="email"&gt; <br>
+               <br>
+               &lt;button type="submit"&gt;Submit&lt;/button&gt; <br>
+               &lt;/form&gt; 
+
+            
+            </p>
+        </div>
+
+        <div class="card9">
+            <strong>RESULT:</strong> 
+            <form action="">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"> <br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"> <br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </div>     
+        </div>
+
+        <h2>TOPIC 4: HTML Tables</h2>
+        <div class="html-table">
+             <p>HTML tables are structures used to arrange and display data on a webpage in rows and columns, making information easier to read, organise and compare.</p>
+             
+             <p><strong>Uses of HTML Tables</strong></p>
+             <ol>
+                <li>Displaying information in rows and columns.</li>
+                <li>Organising data for easy understanding.</li>
+                <li>Comparing different sets of information.</li>
+                <li>Displaying student records, timetables and examination results.</li>
+             </ol>
+
+             <p>Tags used in HTML tables will be explained in the demonstration of a html table</p>
+
+            </div>
+            <div class="example-cards5">
+
+            <div class="card10"> 
+            <strong>CODE:</strong>
+            <p>
+                 &lt;table border="1"&gt; <br>
+            &lt;tr&gt;<br>
+                &lt;th&gt;HTML Tag&lt;/th&gt;<br>
+                &lt;th&gt;Function&lt;/th&gt;<br>
+    
+            &lt;/tr&gt;<br>
+            &lt;tr&gt;<br>
+                &lt;td&gt;&lt;table&gt;&lt;/td&gt;<br>
+                &lt;td&gt;Defines an HTML table&lt;/td&gt;<br>
+            &lt;/tr&gt;<br>
+            &lt;tr&gt;<br>
+                &lt;td&gt;&lt;tr&gt;&lt;/td&gt;<br>
+                &lt;td&gt;Defines a table row&lt;/td&gt;<br>
+            &lt;/tr&gt;<br>
+            &lt;tr&gt;<br>
+                &lt;td&gt;&lt;th&gt;&lt;/td&gt;<br>
+                &lt;td&gt;Defines a table heading&lt;/td&gt;<br>
+            &lt;/tr&gt;<br>
+            &lt;tr&gt;<br>
+                &lt;td&gt;&lt;td&gt;&lt;/td&gt;<br>
+                &lt;td&gt;Defines a table data cell&lt;/td&gt;<br>
+            &lt;/tr&gt;<br>
+            &lt;tr&gt;<br>
+                &lt;td&gt;&lt;caption&gt&lt;/td&gt;<br>
+                &lt;td&gt;Provides a title caption for the table&lt;/td&gt;<br>
+            &lt;/tr&gt;<br>
+        &lt;/table&gt;<br>
+            </p>
+        </div>
+
+        <div class="card11">
+            <strong>RESULT:</strong>
+             
+            <table border="1">
+            <tr>
+                <th>HTML Tag</th>
+                <th>Function</th>
+    
+            </tr>
+            <tr>
+                <td>&lt;table&gt;</td>
+                <td>Defines an HTML table</td>
+            </tr>
+            <tr>
+                <td>&lt;tr&gt;</td>
+                <td>Defines a table row</td>
+            </tr>
+            <tr>
+                <td>&lt;th&gt;</td>
+                <td>Defines a table heading</td>
+            </tr>
+            <tr>
+                <td>&lt;td&gt;</td>
+                <td>Defines a table data cell</td>
+            </tr>
+            <tr>
+                <td>&lt;caption&gt;</td>
+                <td>Provides a title caption for the table</td>
+            </tr>
+        </table>
+            
+        </div>     
+        </div>
+
+        <h2>TOPIC 5; Semantic Tags</h2>
+        <div class="Semantic-tags">
+             <p>Semantic HTML tags are HTML elements that clearly describe the meaning and purpose of the content they contain, mking webpages easier for the browsers, developers and search engines to understand.</p> 
+             <p><strong>Examples of semantic tags</strong></p>
+            </div>
+
+            <table border="1">
+            <tr>
+                <th>Tag</th>
+                <th>Function</th>
+    
+            </tr>
+            <tr>
+                <td>&lt;header&gt;</td>
+                <td>Defines the introductory section of a webpage or section</td>
+            </tr>
+            <tr>
+                <td>&lt;nav&gt;</td>
+                <td>Define navigation links</td>
+            </tr>
+            <tr>
+                <td>&lt;main&gt;</td>
+                <td>Groups related content together</td>
+            </tr>
+            <tr>
+                <td>&lt;section&gt;</td>
+                <td>Groups related content together</td>
+            </tr>
+            <tr>
+                <td>&lt;article&gt;</td>
+                <td>Defines independent, self-contained content</td>
+            </tr>
+            <tr>
+                <td>&lt;aside&gt;</td>
+                <td>Defines additional or side content</td>
+            </tr>
+            <tr>
+                <td>&lt;footer&gt;</td>
+                <td>Defines the footer of a webpage or section</td>
+            </tr>
+            <tr>
+                <td>&lt;figure&gt;</td>
+                <td>Group images, diagrams or illustrations</td>
+            </tr>
+            <tr>
+                <td>&lt;figcaption&gt;</td>
+                <td>Provides a caption for a figure</td>
+            </tr>
+        </table>
+
+
+        <h2>TOPIC 6: HTML Characters</h2>
+        <div class="html-characters">
+             <p>HTML characters, also known as HTML entities, are special codes used to display reserved characters, symbols and characters that cannot easily be typed directly in HTML documents.</p> 
+             <p>They help browsers display special characters correctly without confusing them with HTML code.</p>
+             <p><strong>Examples of HTML Characters</strong></p>
+
+             <table border="1">
+            <tr>
+                <th>Character</th>
+                <th>HTML Entity</th>
+                <th>Description</th>
+    
+            </tr>
+            <tr>
+                <td>&lt;</td>
+                <td>&amplt;</td>
+                <td>Less than sign</td>
+            </tr>
+            <tr>
+                <td>&gt;</td>
+                <td>&ampgt;</td>
+                <td>Greater than sign</td>
+            </tr>
+            <tr>
+                <td>&amp;</td>
+                <td>&ampamp;</td>
+                <td>Ampersand</td>
+            </tr>
+            <tr>
+                <td>&quot;</td>
+                <td>&ampquot;</td>
+                <td>Double quotation mark</td>
+            </tr>
+            <tr>
+                <td>&apos;</td>
+                <td>&ampapos;</td>
+                <td>Apostrophe</td>
+            </tr>
+            <tr>
+                <td>&copy;</td>
+                <td>&ampcopy;</td>
+                <td>Copyright symbol</td>
+            </tr>
+            <tr>
+                <td>&reg;</td>
+                <td>&ampreg;</td>
+                <td>Registered trademark</td>
+            </tr>
+            <tr>
+                <td>&euro;</td>
+                <td>&ampeuro;</td>
+                <td>Euro symbol</td>
+            </tr>
+            <tr>
+                <td>&pound;</td>
+                <td>&amppound;</td>
+                <td>Pound symbol</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>&ampnbsp;</td>
+                <td>Non-breaking space</td>
+            </tr>
+        </table>
+
+         <p><strong>Examples of HTML Characters</strong></p>
+         <ol>
+            <li><strong>Name entities:</strong>Use a predefined name beginning with &amp; and ending with &semi;. Example: &ampcopy; </li>
+            <li><strong>Numeric entities:</strong>Use a numerical code to represent a character. Example: &amp#169;</li>
+         </ol>
+         <p>A demonstration is given below</p>
+            </div>
+           <div class="example-cards6">
+
+            <div class="card12"> 
+            <strong>CODE:</strong> 
+        
+            <p>&lt;p&gt;5 &amplt; 10&lt;/p&gt; </p>
+           <p>&lt;p&gt; Tom &ampamp; Jerry&lt;/p&gt;</p>
+           <p> &lt;p&gt;&ampcopy; 2026 All Rights Reserved.&lt;/p&gt; </p>         
+            
+        </div>
+
+        <div class="card13">
+            <strong>RESULT:</strong> 
+            <p>5 &lt; 10</p>
+            <p>Tom &amp; Jerry</p>
+            <P>&copy; 2026 All Rights Reserved.</P>
+        </div>     
+        </div>  
+
+        <h2>TOPIC 7: HTML Media(Audio and Video Controls)</h2>
+        <div class="html-media">
+             <p>HTML Media refers to the HTML elements used to add and display multimedia content such as audio, images and videos, on a webpage.</p>
+             
+             <p>HTML provides specific tas that allow developers to embed media files into websites.</p>
+             <ol>
+                <li><strong>HTML Audio</strong><br> The &lt;auido&gt; tag is used to embed sound or audio files into a webpage, allowing users to play and listen to audio.<br> 
+                    <p><strong>Attributes</strong></p>
+                <ul>
+                    <li>'controls': Displays audio controls such as play, pause and volume</li>
+                    <li>'autoplay': Automatically starts playing the audio</li>
+                    <li>'loop': Repeats the audio continuously.</li>
+                    <li>'muted':Mutes the audio by default</li>
+                </ul> <p><strong>Example</strong></p>
+
+                <div class="example-cards7">
+
+            <div class="card14"> 
+            <strong>CODE:</strong>
+            <br> <br> <br>
+            
+            &lt;audio src="funny moosique.mp3" controls&gt;<br>&lt;/audio&gt;       
+            
+        </div>
+
+        <div class="card15">
+            <strong>RESULT:</strong> 
+            <br> <br> <br> 
+            <audio src="funny moosique.mp3" controls></audio>
+        </div>     
+        </div>  
+               </li>
+                <li><strong>HTML Images</strong><br> The &lt;imp&gt; tag used to embed or display images on a webpage. 
+                    <p><strong>Attributes</strong></p> 
+                    <ul>
+                        <li>'src': Specifies the image location or file path</li>
+                        <li>'alt': Provides alternative text if the image cannot be displayed.</li>
+                        <li>'width': Specifies the image width.</li>
+                        <li>'height': Specifies the image height</li>
+                    </ul>
+                    <p><strong>Example</strong></p>
+
+                     <div class="example-cards8">
+
+            <div class="card16"> 
+            <strong>CODE:</strong>
+            <br> <br> <br>
+            
+            &lt;img src="download (3).png" alt="y2k Tiger" width="300px" height="150px" controls&gt;<br>&lt;/img&gt;       
+            
+        </div>
+
+        <div class="card17">
+            <strong>RESULT:</strong> 
+            <br> <br> <br> 
+            <img src="download (3).png" alt="y2k Tiger" width="300px" height="150px" controls></img>
+        </div>     
+        </div>  
+
+                </li>
+                <li><strong>HTML Videos</strong><br> The &lt;video&gt; is used to embed and display video files on a webpage, allowing users to watch videos directly on the website.<br> 
+                    <p><strong>Attributes</strong></p>
+                <ul>
+                    <li>'controls': Displays video controls such as play, pause and volume.</li>
+                    <li>'autoplay': Automatically starts playing the audio.</li>
+                    <li>'loop': Repeats the video continuously.</li>
+                    <li>'muted':Mutes the video by default.</li>
+                    <li>'poster': specifies an image displayed before the video plays.</li>
+                    <li>'width' and 'height': Specify the dimensions of the video.</li>
+                </ul> <p><strong>Example</strong></p>
+
+                <div class="example-cards9">
+
+            <div class="card18"> 
+            <strong>CODE:</strong>
+            <br> <br> <br>
+            
+            &lt;src="tori content.mp4" width="200px" height="4000px" controls&gt;<br>&lt;/video&gt;       
+            
+        </div>
+
+        <div class="card19">
+            <strong>RESULT:</strong> 
+            <br> <br> <br> 
+            <video src="tori content.mp4" width="200px" height="400px" controls></video>
+        </div>     
+        </div>
+    </li>
+                
+
+    </body>
+</html>
